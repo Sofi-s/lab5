@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+mandelbrot/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+
+# Результаты работы программы
+*.ppm
